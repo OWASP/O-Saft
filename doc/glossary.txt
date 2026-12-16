@@ -1,5 +1,5 @@
 
-# SID	@(#) glossary.txt 3.15 26/10/07 12:15:44
+# SID	@(#) glossary.txt 3.16 26/12/16 14:25:48
 
 # acronym | description
 #------+----------------------------------------------------------------------+
@@ -507,6 +507,9 @@ MISTY	Mitsubishi Improved Security Technology (aka Matsui, Ischikawa, Sorimachi,
 MISTY1	64-bit symmetric block cipher (1995)
 MISTY2	??
 ML-DSA	Module-Lattice-Based Digital Signature Algorithm; post-quantum hash function
+ML-DSA-44	Module-Lattice-Based Digital Signature Algorithm; post-quantum hash function
+ML-DSA-65	Module-Lattice-Based Digital Signature Algorithm; post-quantum hash function
+ML-DSA-87	Module-Lattice-Based Digital Signature Algorithm; post-quantum hash function
 ML-KEM	Module Lattice-Based Key-Encapsulation Mechanism; post-quantum hash function, signature
 ML-KEM-512	??
 MLS	Message Layer Security
@@ -895,6 +898,8 @@ wolfSSL	SSL library mainly intended and used for embedded and real-time systems
 X.680	X.680: ASN.1
 X.509	X.509: The Directory - Authentication Framework
 X25519	alias for Curve25519 ?
+X25519MLKEM768	hybrid encryption (combination of X25519 and ML-KEM)
+	alias for Curve25519 ?
 X448	alias for Curve448 ?
 X680	X.680: ASN.1
 X509	X.509: The Directory - Authentication Framework
